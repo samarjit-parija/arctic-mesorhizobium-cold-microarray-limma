@@ -34,5 +34,5 @@ The analysis was performed in R and RStudio for the **Coding for Biologists (Coh
 ## Author
 Samarjit Parija  
 Integrated B.Tech + M.Tech in Biotechnology  
-KIIT University, Bhubaneswar[cite: 28]  
-GitHub: @samarjit-parija[cite: 28]
+KIIT University, Bhubaneswar
+GitHub: @samarjit-parija
